@@ -75,7 +75,7 @@ Gargantuan Dragon
 
 **Multiattack.** Mens makes three attacks, one of which may be its Mind Rend, and uses its Frightful Presence.
 
-**Mind Rend.** Ranged Weapon Attack: +17 to hit, reach 50 ft., one target. Hit: 29 (5d8 +7) psychic damage. The creature must make a DC 22 Intelligence saving throw. On a failure, the creature's Intelligence or Wisdom score is reduced by 1.
+**Mind Rend.** Ranged Weapon Attack: +17 to hit, reach 50 ft., one target. Hit: 29 (5d8 +7) psychic damage. The creature must make a DC 22 Intelligence saving throw. On a failure, the creature's Intelligence or Wisdom score is reduced by 1. This reduction lasts until the end of 1d4 long rests.
 
 **Bite.** Melee Weapon Attack: +13 to hit, reach 15 ft., one target. Hit: 17 (2d10 +6) piercing damage plus 9 (2d8) psychic damage. If the target is a huge or smaller creature, it is grappled and takes 9 (1d8 + 5) psychic damage at the start of each of its turns until the grapple ends. Mens can have only one target grappled by its jaws at a time (escape DC 16).
 
