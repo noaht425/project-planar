@@ -33,5 +33,5 @@ Exclusive Offerings (must bring materials):
 	- 45,000 GP
 - Eye of the Beholder Head Brand: 2/LR, Action: random beholder eye ray, you must make DC 15 CON save or gain level of exhaustion
 	- 38,000 GP
-- Put Fiend Hellbrand: immune to fire damage, weapon attacks add 2d6 fire, 1/LR emit 20ft aura of 3d6 fire damage for 1 minute, vulnerability to radiant damage
+- Pit Fiend Hellbrand: immune to fire damage, weapon attacks add 2d6 fire, 1/LR emit 20ft aura of 3d6 fire damage for 1 minute, vulnerability to radiant damage
 	- 35,000 GP
