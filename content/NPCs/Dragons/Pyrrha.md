@@ -69,7 +69,7 @@ Gargantuan dragon
 
 **Vainglorious Strength.** If Pyrrha succeeds on a Strength saving throw, the next attack it makes before the end of its next turn has advantage. The first time each turn Pyrrha fails a Strength saving throw, it flies into a fury: it gains 20 temporary hit points and its melee attacks deal an extra 9 (2d8) fire damage until the end of its next turn.
 
-**Unbound.** Pyrrha can't be banished or forced to another plane against its will. Any effect that would fully enclose it or remove it from the battlefield — forcecage, maze, imprisonment, Otiluke's resilient sphere, and the like — instead ends at the start of Pyrrha's next turn as it smashes or burns free. It suffers no effect (such as forcecage's dispel-only clause) that would prevent this.
+**Unbound.** Pyrrha can't be banished or forced to another plane against its will. Any effect that would fully enclose it or remove it from the battlefield — forcecage, maze, imprisonment, Hold Monster, Otiluke's resilient sphere, and the like — instead ends at the start of Pyrrha's next turn as it smashes or burns free. It suffers no effect (such as forcecage's dispel-only clause) that would prevent this.
 
 **Whorlflame Landing.** The first time each turn that Pyrrha lands on a solid surface after descending from at least 20 ft., each creature within 30 ft. of it is pushed up to 15 ft away and begins Burning (1d10).
 
